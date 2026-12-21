@@ -1,12 +1,12 @@
-##Interactive JS Lab
+**Interactive JS Lab**
 
-##About the Project
+**About the Project**
 
 This is a simple Campus Canteen Ordering System created using HTML, CSS, and JavaScript.
 
 It allows users to view food items, add items to the cart, change quantities, calculate the bill, and place orders.
 
-##Features
+**Features**
 
 - Variables and Scope
 - Functions
@@ -19,18 +19,18 @@ It allows users to view food items, add items to the cart, change quantities, ca
 - GST and Discount Calculation
 - Place Order
 
-##Technologies Used
+**Technologies Used**
 
 - HTML
 - CSS
 - JavaScript
 
-##How to Run
+**How to Run**
 
 1. Clone or download this repository.
 2. Open the project folder in VS Code.
 3. Open "index.html" in your browser.
 
-##Project
+**Project**
 
 Created as part of WT Lab Task 03.
