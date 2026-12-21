@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #245c45;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+h2 {
+    color: #245c45;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #245c45;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    margin: 8px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #183d2e;
+}
+
+input {
+    padding: 10px;
+    margin: 10px 0;
+    width: 250px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+input:focus {
+    outline: 2px solid #245c45;
+}
+
+.food-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.food-card {
+    background-color: #edf5ef;
+    padding: 20px;
+    width: 180px;
+    text-align: center;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: scale(1.05);
+    background-color: #d9ecdf;
+}
+
+#cart {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #edf5ef;
+    border-radius: 8px;
+}
+
+.cart-item {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+footer {
+    background-color: #245c45;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .food-container {
+        justify-content: center;
+    }
+
+    section {
+        width: 95%;
+    }
+}
