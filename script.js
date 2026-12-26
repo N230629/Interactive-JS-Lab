@@ -167,6 +167,7 @@ document.querySelectorAll(".addBtn").forEach(function(button) {
             });
         }
         displayCart();
+        console.log(cart);
     });
 });
 function displayCart() {
